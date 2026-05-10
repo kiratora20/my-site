@@ -52,6 +52,7 @@ function JobMap({ campusId, jobs, selectedId, onSelect }) {
               key={job.id}
               role="button"
               tabIndex={0}
+              className="cursor-pointer outline-none focus:outline-none [&:focus-visible]:outline-none"
               style={{ cursor: "pointer" }}
               onClick={() => onSelect(job.id)}
               onKeyDown={(e) => {
